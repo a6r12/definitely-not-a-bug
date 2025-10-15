@@ -1,0 +1,35 @@
+### Получить все задачи
+GET http://localhost:3000/tasks
+Accept: application/json
+
+### Получить задачу по идентификатору
+GET http://localhost:3000/tasks/1
+Accept: application/json
+
+### Создать новую задачу
+POST http://localhost:3000/tasks
+Accept: application/json
+Content-Type: application/json
+
+{
+    "title": "Пососи",
+    "complited": false
+}
+
+### Обновить созданную задачу по идентификатору
+PUT http://localhost:3000/tasks/2
+Accept: application/json
+Content-Type: application/json
+
+{
+    "title": "Помыть жопу",
+    "complited": true
+}
+
+### Удалить задачу по идентификатору
+DELETE http://localhost:3000/tasks/12
+Accept: application/json
+
+### Посчитать даты
+GET http://localhost:3000/date-calculator?days=4
+Accept: application/json
